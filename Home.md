@@ -56,7 +56,7 @@ each(
 )
 ```
 
-### dataPath(<path>)
+### dataPath(path)
 In the above example `dataPath("data[*]")` means the function is looking in the folder *\data\* which contains the *date* file and *list_of_letters* folder.
 
 ### create(Object,fields(...))
