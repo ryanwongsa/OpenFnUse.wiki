@@ -77,7 +77,10 @@ The `b` component within `field` represents where the data is coming from. This 
 ##### ODK Version
 `field("Date__c", dataValue("date"))` inserts the contents of "date" from ODK into "Date__c" in Salesforce.
 ##### Custom Version
-
+```
+field(Object,function(state){return ...})
+```
+In order to make customised data stored in **Salesforce** a `function` needs to be created. The above code shows the general structure where `return` is sends to data to be stored in the **Salesforce** Object.
 
 
 
