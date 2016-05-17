@@ -42,3 +42,30 @@ The general structure for these type of statements is:
 ```javascript
 function(state) { return (<Condition>)?<Output if Condition is Met>:<Output if Condition is NOT Met>)
 ```
+
+
+# Merge
+```javascript
+each(
+    merge(dataPath("data[*].list_of_letters[*]"), fields(
+        field("parentId", function(state) { return state.references[state.references.length-1].id}),
+        field("date", dataValue("$.data[*].date")),
+    )),
+    create("Object__c", fields(
+        field("id", dataValue("parentId")),
+        field("Date__c", dataValue("date"))
+      
+    ))
+)
+```
+`merge` allows for all items from the `dataPath` have access to the same fields.
+
+```javascript
+field("parentId", function(state) { return state.references[state.references.length-1].id}),
+```
+In the above example `parentId` is obtained from the first record ID made by **OpenFn**. Each of the items in *list_of_letters* will now have access to the same `parentId` and can use it in the same method as the **ODK method**.
+
+```javascript
+field("date", dataValue("$.data[*].date")),
+```
+This example uses `$` to use to specify the path within the fields. i.e it takes *date* from `data[*]` and not `data[*].list_of_letters[*]` 
