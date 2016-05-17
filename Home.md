@@ -82,7 +82,7 @@ In the case of `dataPath("data[*]")` using the above example there is only one i
 
 In the case of `dataPath("list_of_letters[*]")` using the above example there is three item in the list. 
 
-Note When using `dataPath("list_of_letters[*]")`, the `"list_of_letters":["abc","def","ghi"]` is can be seen as
+Note When using `dataPath("list_of_letters[*]")`, the `"list_of_letters":["abc","def","ghi"]` can be seen as
 ```json
 "list_of_letters":[
      {
