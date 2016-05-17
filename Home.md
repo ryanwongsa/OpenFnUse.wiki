@@ -27,11 +27,18 @@ Below is the extracted data from the ODK form.
       }
     ]
 ```
+>Fields with similar structure to `date` are types from ODK such as *text*, *date*, *integer*, *select_one*.
 
-This is similar to directories on a computer.
+>Fields with similar structure to `list_of_letters` is obtained from the *select_multiple* type in ODK.
+
+The structure is similar to directories on a computer.
+
 Left of the `:` represents the name of the file / folder. Right of the `:` represents the contents of the file or folder.
+
 Square brackets `[ ]` on the right of `:` can be treated as contents of a folder.
+
 While quotations `" "` are treated as contents of a file.
+
 Example using the above extracted data:
 ```
 \data\ (folder)
