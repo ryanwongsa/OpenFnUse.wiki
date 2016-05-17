@@ -63,7 +63,7 @@ each(
 ```
 
 ### each(dataPath(\<path\>),\<B\>)
-Each goes through each of the items in the list from the path specified. Therefore for each item it completes the statements within \<B\> component. 
+`each` goes through each of the items in the list from the path specified. Therefore for each item the contents of the `<B>` component will execute. 
 
 In the case of `dataPath("data[*]")` using the above example there is only one item in the data list. But in the example below we have two items which are separated by a comma.
 
@@ -112,7 +112,7 @@ Suppose we used `dataPath("data[*].list_of_letters[*]")`, then we would be looki
 ### create(Object,fields(...))
 In the above example the "Object__c" represents the Object in **Salesforce** where you want create the data to be stored.
 
-NOTE: If the `dataPath("data[*]")` and using the below data with 2 items, it would create 2 records within **Salesforce**.
+NOTE: If the `data[*]` is used as the `dataPath` and using the below data with 2 items, it would create 2 records within **Salesforce**.
 
 ```json
 "data": [
