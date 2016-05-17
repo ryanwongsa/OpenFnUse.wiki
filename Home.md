@@ -82,7 +82,7 @@ field(Object,function(state){return ...})
 ```
 In order to make customised data stored in **Salesforce** a `function` needs to be created. The above code shows the general structure where `return` is sends to data to be stored in the **Salesforce** Object.
 
-In the next Section the focus is on making custom return fields and the conversion of **ODK** fields to **Salesforce** fields
+In the next Section the focus is on making custom return fields and the conversion of **ODK** fields to **Salesforce** fields.
 
 
 
