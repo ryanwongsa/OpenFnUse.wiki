@@ -19,7 +19,7 @@
 ### Structure of JSON Data
 
 Below is the extracted data from the ODK form.
-```
+```json
 "data": [
     {
       "date":"2016-05-11",
@@ -52,7 +52,7 @@ NOTE: `"list_of_letters":["a","b","c"]` is equivalent to `"list_of_letters":["0"
 
 
 ## OpenFn Language Structure
-```
+```javascript
 each(
     dataPath("data[*]"),
         create("Object__c", fields(
