@@ -27,3 +27,18 @@ field("subject__c",function(state){return dataValue("date")(state).replace(/-/g,
 The following code does the same as the replace characters method above but also concatenates the *name* field from **ODK** with it and includes " from " between the two fields and stores this within *subject__c* in **Salesforce**.
 >i.e "2016-02-15" (ODK date) and "Bob" (ODK name) -> "2016\*02\*15 from Bob" (Salesforce subject__c)
 
+
+### Conditional Changes to Text (If Statements) 
+
+```javascript
+field("check__c", function(state) { return ((dataValue("check")(state)==="yes")?"true":"false")}),
+```
+Suppose a `select_one` field called *check* was created in **ODK** with the options "yes" or "no". Instead of storing "yes" or "no" in **Salesforce** you wanted to store "true" or "false". The above code would store in **Salesforce** "true" if "yes" and "false" if "no".
+> "yes" (ODK) -> "true"  (Salesforce)
+
+> "no"  (ODK) -> "false" (Salesforce)
+
+The general structure for these type of statements is:
+```javascript
+function(state) { return (<Condition>)?<Output if Condition is Met>:<Output if Condition is NOT Met>)
+```
