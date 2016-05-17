@@ -66,6 +66,8 @@ each(
 ### dataPath(path)
 In the above example `dataPath("data[*]")` means the function is looking in the folder *\data\* which contains the *date* file and *list_of_letters* folder.
 
+Suppose we used `dataPath("data[*].list_of_letters[*]")`, then we would be looking in the folder *\list_of_letters\* which contains the *0*, *1* and *2* files and not *date* file.
+
 ### create(Object,fields(...))
 In the above example the "Object__c" represents the Object in **Salesforce** where you want the data to be stored.
 
