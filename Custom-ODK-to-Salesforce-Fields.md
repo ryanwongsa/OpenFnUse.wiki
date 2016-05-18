@@ -43,7 +43,7 @@ The general structure for these type of statements is:
 function(state) { return (<Condition>)?<Output if Condition is Met>:<Output if Condition is NOT Met>)
 ```
 
-
+### Select_multiple (ODK) to Multipicklist (Salesforce)
 
 
 # Merge
