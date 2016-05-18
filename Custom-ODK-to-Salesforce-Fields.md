@@ -68,4 +68,4 @@ In the above example `parentId` is obtained from the first record ID made by **O
 ```javascript
 field("date", dataValue("$.data[*].date")),
 ```
-This example uses `$` to use to specify the path within the fields. i.e it takes *date* from `data[*]` and not `data[*].list_of_letters[*]` 
+This example uses `$` to use to specify the dataPath within the fields. i.e it takes *date* from `data[*]` and not `data[*].list_of_letters[*]` 
